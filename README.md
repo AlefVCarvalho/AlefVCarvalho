@@ -37,14 +37,6 @@ Me chamo Alef Vinicius C Carvalho, tenho 19 anos, sou brasileiro e residente no 
     />
 </a>
 
-<a href="https://github.com/AlefVCarvalho?tab=repositories&sort=stargazers">
-    <img
-        alt="Total de estrelas no GitHub"
-        title="Total de estrelas recebidas no GitHub"
-        src="https://custom-icon-badges.demolab.com/github/stars/AlefVCarvalho?color=55960c&style=for-the-badge&labelColor=488207&logo=star&logoColor=white&label=Estrelas"
-    />
-</a>
-
 <a href="https://github.com/AlefVCarvalho">
     <img
         alt="Total de commits no GitHub"
